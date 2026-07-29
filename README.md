@@ -1,64 +1,78 @@
 # 🤖 BotLeague Frontend Assignment
 
-A responsive frontend implementation of the **BotLeague** website based on the provided Figma design.
+A modern and responsive frontend implementation of the **BotLeague** website, developed based on the provided Figma design.
 
-The application is developed using **React.js, TypeScript, Vite, and CSS**, with reusable components and responsive layouts.
+The application is built using **React.js, TypeScript, Vite, and CSS**, following a component-based approach with responsive layouts for desktop, tablet, and mobile devices.
 
 ---
 
 ## 🚀 Live Demo
 
-🔗 **Live Website:** Add your deployed link here
+The BotLeague frontend is successfully deployed on **Vercel**.
+
+🔗 **Live Website:**
+https://frontend-assignment1-theta.vercel.app/
 
 ---
 
 ## 💻 GitHub Repository
 
-🔗 **Repository:** Add your GitHub repository link here
+The complete source code is available on GitHub.
+
+🔗 **Repository:**
+https://github.com/komalgithub677/FrontendAssignment1
 
 ---
 
 ## 📌 Project Overview
 
-BotLeague is a robotics competition platform that provides information about robotics events, competitions, rankings, categories, and community participation.
+**BotLeague** is a robotics competition platform that provides information about robotics events, competitions, rankings, categories, disciplines, and community participation.
 
-This frontend was developed as part of a **Frontend Development Assignment** based on the provided Figma UI design.
+This frontend application was developed as part of a **Frontend Development Assignment**, based on the provided Figma UI design.
 
-The main goal was to recreate the provided design while maintaining responsive behavior, clean code structure, and reusable React components.
+The main objective of the project was to accurately recreate the provided design while maintaining:
+
+* Responsive layouts
+* Clean and organized code
+* Reusable React components
+* Modern UI design
+* Cross-device compatibility
+* Maintainable project structure
 
 ---
 
 ## ✨ Features
 
-- Responsive navigation bar
-- Hero section
-- Live robotics event information
-- Upcoming events
-- Past competition results
-- User journey section
-- BotLeague information section
-- Robotics competition categories
-- Competition disciplines
-- League advantages
-- Player leaderboard
-- Community registration forms
-- Sponsors section
-- Social media links
-- Footer with quick links
-- Responsive design for desktop, tablet, and mobile devices
+* Responsive navigation bar
+* Modern hero section
+* Live robotics event information
+* Upcoming events section
+* Past competition results
+* User journey section
+* BotLeague information section
+* Robotics competition categories
+* Competition disciplines
+* League advantages
+* Player leaderboard
+* Community registration forms
+* Sponsors section
+* Social media links
+* Footer with quick navigation links
+* Responsive layouts for desktop, tablet, and mobile devices
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|------------|---------|
-| React.js | Frontend development |
-| TypeScript | Type-safe JavaScript development |
-| Vite | Development and build tool |
-| CSS3 | Styling and responsive design |
-| Lucide React | Icons |
-| HTML5 | Page structure |
+| Technology   | Purpose                          |
+| ------------ | -------------------------------- |
+| React.js     | Frontend development             |
+| TypeScript   | Type-safe JavaScript development |
+| Vite         | Development and build tool       |
+| CSS3         | Styling and responsive design    |
+| Lucide React | Icons                            |
+| HTML5        | Page structure                   |
+| Vercel       | Application deployment           |
 
 ---
 
@@ -90,13 +104,13 @@ botleague/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/komalgithub677/FrontendAssignment1.git
 ```
 
-### 2. Navigate to the project
+### 2. Navigate to the project directory
 
 ```bash
-cd botleague
+cd FrontendAssignment1
 ```
 
 ### 3. Install dependencies
@@ -105,13 +119,7 @@ cd botleague
 npm install
 ```
 
-### 4. Install Lucide React
-
-```bash
-npm install lucide-react
-```
-
-### 5. Start the development server
+### 4. Start the development server
 
 ```bash
 npm run dev
@@ -127,15 +135,15 @@ http://localhost:5173/
 
 ---
 
-## 🏗️ Build for Production
+## 🏗️ Production Build
 
-Run:
+To create a production build, run:
 
 ```bash
 npm run build
 ```
 
-The production build will be generated inside the:
+The optimized production files will be generated inside the:
 
 ```text
 dist/
@@ -143,7 +151,7 @@ dist/
 
 directory.
 
-To preview the production build:
+To preview the production build locally:
 
 ```bash
 npm run preview
@@ -151,51 +159,65 @@ npm run preview
 
 ---
 
+## 🌐 Deployment
+
+The application is deployed using **Vercel**.
+
+### Production URL
+
+https://frontend-assignment1-theta.vercel.app/
+
+The deployment provides a publicly accessible production version of the BotLeague frontend application.
+
+---
+
 ## 📱 Responsive Design
 
-The website is designed to work across different screen sizes, including:
+The application is designed to provide a consistent user experience across different screen sizes, including:
 
-- Desktop
-- Laptop
-- Tablet
-- Mobile devices
+* Desktop
+* Laptop
+* Tablet
+* Mobile devices
 
-CSS media queries are used to adjust layouts, grids, navigation elements, cards, and content for smaller screens.
+CSS media queries and responsive layouts are used to adjust navigation elements, grids, cards, typography, and other UI components based on the available screen size.
 
 ---
 
 ## 🎨 Design Reference
 
-The UI implementation is based on the **BotLeague Figma design provided as part of the assignment**.
+The UI implementation is based on the **BotLeague Figma design provided as part of the frontend assignment**.
 
-The implementation focuses on reproducing the:
+The implementation focuses on recreating key visual elements of the design, including:
 
-- Dark futuristic theme
-- Typography
-- Red accent colors
-- Competition cards
-- Category cards
-- User journey
-- Leaderboard
-- Registration cards
-- Footer layout
+* Dark futuristic theme
+* Red accent colors
+* Typography
+* Competition cards
+* Category cards
+* User journey
+* Leaderboard
+* Registration cards
+* Sponsors
+* Footer layout
 
 ---
 
 ## 🔮 Future Improvements
 
-Some improvements that can be added in the future include:
+Future enhancements could include:
 
-- Backend API integration
-- User authentication
-- Real event registration
-- Dynamic competition data
-- Dynamic leaderboard
-- Form validation
-- User dashboard
-- Event filtering
-- Live competition updates
-- Improved animations and transitions
+* Backend API integration
+* User authentication and authorization
+* Real event registration
+* Dynamic competition data
+* Dynamic leaderboard
+* Form validation and submission
+* User dashboard
+* Event filtering and search
+* Live competition updates
+* Improved animations and transitions
+* Performance optimization
 
 ---
 
@@ -209,17 +231,19 @@ Computer Engineering Student | Software Engineer | Java & Full Stack Developer
 
 ## 📄 Assignment
 
-This project was developed as part of a **Frontend Development Assignment** to demonstrate skills in:
+This project was developed as part of a **Frontend Development Assignment** to demonstrate practical skills in:
 
-- React.js
-- TypeScript
-- Responsive Web Design
-- Component-based development
-- CSS
-- UI implementation from Figma
+* React.js
+* TypeScript
+* Responsive Web Design
+* Component-based development
+* CSS
+* UI implementation from Figma
+* Frontend deployment using Vercel
+* Git and GitHub
 
 ---
 
 ## 📜 License
 
-This project was created for assignment and demonstration purposes.
+This project was created for **assignment, educational, and demonstration purposes**.
